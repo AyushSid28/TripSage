@@ -1,0 +1,5 @@
+logs/
+.env
+venv/
+TRAVELLING_AGENT.egg-info/
+__pycache__/
